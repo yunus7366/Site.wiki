@@ -1,0 +1,1 @@
+[![CI](https://github.com/yunus7366/Site/actions/workflows/blank.yml/badge.svg?branch=yunus7366-patch-1&event=page_build)](https://github.com/yunus7366/Site/actions/workflows/blank.yml)
